@@ -1,8 +1,21 @@
-# LaTeX 使用技巧 (Last update:8/28/2020 8:49:44 AM)
+# LaTeX 使用技巧 (Last update:9/7/2020 10:49:22 PM)
 📢 Learn to use LaTeX 🔔
 
+## 目录：
+1. [LaTeX图片](#1)
+2. [LaTeX表格](#2)
+3. [LaTeX公式](#3)
+4. [LaTeX算法](#4)
+5. [LaTeX参考文献](#5)
+6. [Latex多行注释快捷键](#6)
+7. [LaTeX转Word](#7)
 
-### LaTeX图片
+
+
+----------
+
+
+### <h3 id="1">LaTeX图片</h3>
 
 **【实用】Latex中插图总结（一）**        
 🚪 https://blog.csdn.net/chichoxian/article/details/52588833    
@@ -51,7 +64,7 @@
 ----------
 
 
-### LaTeX表格
+### <h3 id="2">LaTeX表格</h3>
 
 **【实用】Latex基本表格绘制**   
 🚪 https://blog.csdn.net/JueChenYi/article/details/77116011
@@ -91,7 +104,7 @@
 
 
 
-### LaTeX公式    
+### <h3 id="3">LaTeX公式</h3>    
 
 **怎样用LaTeX优雅地打印数学的一切**  
 🚪 https://www.jianshu.com/p/f5d475d6904e
@@ -194,7 +207,7 @@
 
 ----------
 
-### LaTeX算法
+### <h3 id="4">LaTeX算法</h3>
 
 
 **LaTeX算法排版例子**    
@@ -225,7 +238,7 @@
 
 ----------
 
-### LaTeX参考文献
+### <h3 id="5">LaTeX参考文献</h3>
 
 **Latex小白入门（2）——如何用.bib文件自动生成论文Reference**❤️❤️❤️     
 🚪 https://blog.csdn.net/tmylzq187/article/details/51355261
@@ -307,10 +320,22 @@
     \end{IEEEbiography}
 
 
+**Latex 作者上角标，通讯作者的小信封标记**
+🚪 https://blog.csdn.net/u010682375/article/details/79732977    
+
+添加方式如下：
+
+    \author{Lily\textsuperscript{1}        \and
+        Alexw\textsuperscript{2}  }
+
+显示为：
+
+![](https://img-blog.csdn.net/20180328195546362?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3UwMTA2ODIzNzU=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+
 ----------
 
 
-### Latex多行注释快捷键
+### <h3 id="6">Latex多行注释快捷键</h3>
 
 1. 注释    
 "Ctrl" + "T"
@@ -323,7 +348,7 @@
 
 ----------
 
-### LaTeX转Word
+### <h3 id="7">LaTeX转Word</h3>
 **【实用】怎么用Pandoc把Latex转换成MS Word文档 **   
 🚪 https://www.jianshu.com/p/dc62b915920e     
 
