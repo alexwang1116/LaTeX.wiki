@@ -1,4 +1,4 @@
-# LaTeX 使用技巧 (Last update:9/7/2020 10:49:22 PM)
+# LaTeX 使用技巧 (Last update:9/8/2020 10:38:20 AM)
 📢 Learn to use LaTeX 🔔
 
 ## 目录：
@@ -165,6 +165,13 @@
 
 
 
+
+**【实用】LaTeX不会写的符号手写自动输出对应命令**         
+🚪 http://detexify.kirelabs.org/classify.html
+
+
+
+
 **希腊字母发音对照表及其latex命令**    
 🚪 https://blog.csdn.net/lanchunhui/article/details/49819445
 
@@ -320,7 +327,7 @@
     \end{IEEEbiography}
 
 
-**Latex 作者上角标，通讯作者的小信封标记**
+**Latex 作者上角标，通讯作者的小信封标记**     
 🚪 https://blog.csdn.net/u010682375/article/details/79732977    
 
 添加方式如下：
